@@ -1,16 +1,36 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**0xOualid/0xOualid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://readme-typing-svg.herokuapp.com/?lines=01110111+01100101+01101100+01100011+01101111+01101101+01100101&center=true&width=800&height=50&color=00FF41&vCenter=true&size=24">
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+<details>
+<summary>About Me</summary>
+
+<br>
+
+- I'm Oualid, a Digital Infrastructure and Cybersecurity student.
+- Based in Morocco.
+- Interested in cybersecurity, networking, Linux, and penetration testing.
+- Currently developing my technical skills through hands-on labs and personal projects.
+
+</details>
+
+---
+
+<details>
+<summary>Links</summary>
+
+<br>
+
+- [Email](mailto:oualid.el.bakkal@proton.me)
+
+- [LinkedIn](https://www.linkedin.com/in/oualid-el-bakkal)
+
+- [GitHub](https://github.com/0xOualid)
+
+</details>
+
+---
