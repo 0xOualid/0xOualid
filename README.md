@@ -31,6 +31,10 @@
 
 - [GitHub](https://github.com/0xOualid)
 
+- [TryHackMe](https://tryhackme.com/p/0xOualid?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=86951f2344c6&utm_source=copy)
+
+- [HackTheBox](https://profile.hackthebox.com/profile/01a2246b-2ca9-70b0-9872-a3d2e430989d?utm_medium=copy_url)
+
 </details>
 
 ---
