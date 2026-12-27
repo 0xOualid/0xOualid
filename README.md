@@ -13,7 +13,7 @@
 
 - I'm Oualid, a Digital Infrastructure and Cybersecurity student.
 - Based in Morocco.
-- Interested in cybersecurity, networking, Linux, and penetration testing.
+- Interested in Cybersecurity, Networking, Linux and Scripting.
 - Currently developing my technical skills through hands-on labs and personal projects.
 
 </details>
